@@ -4,7 +4,7 @@ Les branches commencent dans la majorité des cas par>
 * bugfix-front/<description>
 * bugfix-back/<description>
 1 - Se déplacer sur la branche develop (git checkout develop)
-2 - Créer et se déplacer sur une nouvelle branche (git checkout <nom_de_la_branche>)
+2 - Créer et se déplacer sur une nouvelle branche (git checkout -b <nom_de_la_branche>)
 3 - Une fois les modifs effectué et le travail terminé
 -> git add . puis git commit -m "<nom_du_commit>" puis git push
 4-  Faire une Pull Request sur GitHub pour pouvoir merge la branche sur develop (modifié) 
