@@ -3,7 +3,7 @@ Welcome to the wns-javaangular-2302-devadore wiki!
 ................#  sinon ça crache !
 
 * Pour lancer le projet "starter" (4/21/203) il faut dans le fichier "application .properties" faire pointer la base de donnée sur un schéma (par ex. quizz4all) et une table (par ex. user) et entrer vos valeurs personnelles (name + pswd).
-ici j'ai utiliser un schéma perso (users) et pointé sur une table user.
+ici j'ai utiliser un schéma perso (users) et pointé sur une table user(`id`, `firstname`, `lastname`, `email`).
  
 `spring.datasource.url=jdbc:mysql://localhost:3306/users?serverTimezone=GMT
 spring.datasource.username=perso
