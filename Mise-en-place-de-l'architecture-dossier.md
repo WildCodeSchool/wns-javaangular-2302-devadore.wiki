@@ -16,6 +16,7 @@ spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect`
 * rebuild le projet et le toutime
 
 * créer une liste de user pour avoir du contenu à afficher :
+***
 INSERT INTO `user` (`firstname`, `lastname`, `birthdate`, `email`, `password`, `avatar`, `role_id`, `quiz-room_id`, `quiz_id`, `score`)
 VALUES
     ('John', 'Doe', '1990-05-21 00:00:00', 'johndoe@gmail.com', 'password123', 'https://example.com/avatar1.jpg', 1, 1, 1, 954),
