@@ -1,6 +1,6 @@
 Welcome to the wns-javaangular-2302-devadore wiki!
 
-................#  sinon ça crache !
+................#  sinon ça crache ❌
 
 * Pour lancer le projet "starter" (4/21/203) il faut dans le fichier "application .properties" faire pointer la base de donnée sur un schéma (par ex. quizz4all) et une table (par ex. user) et entrer vos valeurs personnelles (name + pswd).
 
@@ -15,10 +15,6 @@ spring.jpa.show-sql=true
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect`
 
-***
-
-* rebuild le projet et le toutime
-
 *** 
 créer une liste de user pour avoir du contenu à afficher :
 
@@ -29,10 +25,12 @@ VALUES
     ('Michael', 'Johnson', '1987-11-02 00:00:00', 'michaeljohnson@hotmail.com', 'password789', 'https://example.com/avatar3.jpg', 1, 1, 2, 1045),
     ('Emily', 'Brown', '2000-03-15 00:00:00', 'emilybrown@gmail.com', 'passwordabc', 'https://example.com/avatar4.jpg', 2, 2, 1, 1112);
 
-si ça ne fonctionne pas faire son propre petit schéma users + table user ....en attendant !
+🚨 si ça ne fonctionne pas, faire son propre petit schéma users + table user dans son coin ....en attendant !
 
 ***
+***
 
+* rebuild le projet et le toutime
 * run le bonzin (spring + angular)
 
 
