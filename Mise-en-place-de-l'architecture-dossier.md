@@ -25,7 +25,7 @@ VALUES
     ('Michael', 'Johnson', '1987-11-02 00:00:00', 'michaeljohnson@hotmail.com', 'password789', 'https://example.com/avatar3.jpg', 1, 1, 2, 1045),
     ('Emily', 'Brown', '2000-03-15 00:00:00', 'emilybrown@gmail.com', 'passwordabc', 'https://example.com/avatar4.jpg', 2, 2, 1, 1112);
 
-🚨 si ça ne fonctionne pas, faire son propre petit schéma users + table user dans son coin ....en attendant !
+🚨 si ça ne fonctionne pas, faire son propre petit schéma users + table user(`id`, `firstname`, `lastname`, `email`) dans son coin ....en attendant !
 
 ***
 ***
