@@ -17,6 +17,7 @@ Welcome to the wns-javaangular-2302-devadore wiki!
 `spring.sql.init.mode=always`
 
 ***
+> Créer un fichier => backend/src/main/resources/database/schema.sql
 -- -----------------------------------------------------
 -- Schema quizz4all
 -- -----------------------------------------------------
@@ -186,8 +187,8 @@ SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 ***
 
 *** 
-> créer du contenu à afficher :
-fichier `data.sql`
+> créer du contenu à afficher => backend/src/main/resources/database/data.sql
+
 /*LES INSERT DANS CETTE ORDRE POUR EVITER LES CONTRAINTES FK ... VERIFIER QUE LES ID CORRESPONDENT*/
 
 /*ROLE TABLE*/
@@ -242,5 +243,10 @@ INSERT INTO `user` (`firstname`, `lastname`, `birthdate`, `email`, `password`, `
 
 * rebuild le projet et le toutime
 * run le bonzin (spring + angular)
+
+
+***
+> Résultat attendu 👍 
+![image](https://user-images.githubusercontent.com/102355464/233784903-3e2f6bd1-e92c-4cae-b40a-fd6f679f68c9.png)
 
 
