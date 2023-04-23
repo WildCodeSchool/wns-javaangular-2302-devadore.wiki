@@ -2,6 +2,21 @@ Welcome to the wns-javaangular-2302-devadore wiki!
 
 ................#  sinon ça crache ❌
 
+***
+commenter dans le pom.xml (en attendant de pouvoir les faire cohabiter !)
+`<!--       <dependency>`
+         `<groupId>org.springframework.boot</groupId>`
+         `<artifactId>spring-boot-starter-security</artifactId>`
+      `</dependency>-->`
+et
+`<!--       <dependency>`
+         `<groupId>org.springframework.security</groupId>`
+         `<artifactId>spring-security-test</artifactId>`
+         `<scope>test</scope>`
+      `</dependency>-->`
+
+***
+
 * Pour lancer le projet "starter" (4/21/203) il faut dans le fichier "application .properties" faire pointer la base de donnée sur un schéma (par ex. quizz4all) et une table (par ex. user) et entrer vos valeurs personnelles (name + pswd).
 
 ***
