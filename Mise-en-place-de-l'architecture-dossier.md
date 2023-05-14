@@ -16,7 +16,7 @@ Welcome to the wns-javaangular-2302-devadore wiki!
 `spring.jpa.hibernate.ddl-auto=update`
 `spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect`
 
-![UML_DB](https://github.com/WildCodeSchool/wns-javaangular-2302-devadore/blob/basic_architect-security-refactor/server/src/main/resources/database/script.sql)
+![UML_DB](https://github.com/WildCodeSchool/wns-javaangular-2302-devadore/blob/basic_architect-security-refactor/server/src/main/resources/database/quizzforall_UML_DB.png)
 ***
 > Le schéma se trouve => server/src/main/resources/database/script.sql
 ***
@@ -29,8 +29,6 @@ Welcome to the wns-javaangular-2302-devadore wiki!
 * run le bonzin (spring + angular)
 
 
-***
-> Résultat attendu 👍 
-![image](https://user-images.githubusercontent.com/102355464/233784903-3e2f6bd1-e92c-4cae-b40a-fd6f679f68c9.png)
+
 
 
