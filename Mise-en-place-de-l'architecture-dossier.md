@@ -10,8 +10,8 @@ Welcome to the wns-javaangular-2302-devadore wiki!
 * ici j'ai utiliser un schéma `quizzforall` 
  
 `spring.datasource.url=jdbc:mysql://localhost:3306/quizzforall?serverTimezone=GMT`
-`spring.datasource.username=lateam`
-`spring.datasource.password=devAdore`
+`spring.datasource.username=${DATABASE_USERNAME}`
+`spring.datasource.password=${DATABASE_PASSWORD}`
 `spring.jpa.show-sql=true`
 `spring.jpa.hibernate.ddl-auto=update`
 `spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect`
