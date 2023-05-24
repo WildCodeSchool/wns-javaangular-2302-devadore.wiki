@@ -1,8 +1,8 @@
 Les branches commencent dans la majorité des cas par> 
-* feature-front/"description"
-* feature-back/"description"
-* bugfix-front/"description"
-* bugfix-back/"description" <br><br>
+* feature-client/"description"
+* feature-server/"description"
+* bugfix-client/"description"
+* bugfix-server/"description" <br><br>
 1 - Se déplacer sur la branche develop (`git checkout develop`) <br>
 2 - Créer et se déplacer sur une nouvelle branche (`git checkout -b <nom_de_la_branche>`)<br>
 3 - Une fois les modifs effectué et le travail terminé<br>
