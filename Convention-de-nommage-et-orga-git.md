@@ -1,13 +1,13 @@
 Les branches commencent dans la majorité des cas par> 
-* feature-front/<description>
-* feature-back/<description>
-* bugfix-front/<description>
-* bugfix-back/<description>
-1 - Se déplacer sur la branche develop (git checkout develop)
-2 - Créer et se déplacer sur une nouvelle branche (git checkout -b <nom_de_la_branche>)
-3 - Une fois les modifs effectué et le travail terminé
--> git add . puis git commit -m "<nom_du_commit>" puis git push
-4-  Faire une Pull Request sur GitHub pour pouvoir merge la branche sur develop (modifié) 
+* feature-front/"description"
+* feature-back/"description"
+* bugfix-front/"description"
+* bugfix-back/"description" <br><br>
+1 - Se déplacer sur la branche develop (`git checkout develop`) <br>
+2 - Créer et se déplacer sur une nouvelle branche (`git checkout -b <nom_de_la_branche>`)<br>
+3 - Une fois les modifs effectué et le travail terminé<br>
+-> `git add .` puis `git commit -m "<nom_du_commit>"` puis `git push`<br>
+4-  Faire une Pull Request sur GitHub pour pouvoir merge la branche sur develop (modifié) <br>
 
 Le type du commit décrit l’origine du changement. Il peut prendre différentes valeurs :
 
