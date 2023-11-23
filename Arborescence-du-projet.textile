@@ -1,4 +1,4 @@
-Angular :: client-side
+Angular : client-side
 +---app : Fichiers du composant racine (html, scss, ts), servant de point d'entrée pour l'application.
 |   |   app-routing.module.ts
 |   |   app.component.html
@@ -157,7 +157,7 @@ Angular :: client-side
         environment.prod.ts
         environment.ts
 
-A la racine ->        
+A la racine :       
 angular.json : Fichier de configuration pour les projets Angular CLI, spécifiant les paramètres du projet et les options de build.
 Dockerfile : Instructions pour Docker pour construire une image de conteneur pour l'application.
 karma.conf.js : Fichier de configuration pour Karma, un exécuteur de tests pour JavaScript.
@@ -168,7 +168,7 @@ tsconfig.json : Fichier de configuration TypeScript principal, définissant les 
 
 ***
 
-Spring :: server-side
+Spring : server-side
 +---java
 |   \---com
 |       \---wcs
