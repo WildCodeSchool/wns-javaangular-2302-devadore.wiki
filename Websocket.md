@@ -24,3 +24,5 @@ Globalement, on peut résumer notre class avec 3 méthodes.
 - La méthode **onOpen** qui va être appelée lorsqu’un client va emettre une requête websocket (le handshake).
 - Une autre méthode, **onClose**, appelée lorsqu’une connexion websocket sera fermé.
 - Enfin la méthode principale, **onTextMessage**, qui sera appelée lorsqu’un message (de type String) sera reçu. C'est dans cette méthode que la majorité de la logique spécifique à la communication WebSocket (comme la réception et le traitement des données envoyées par le client) est implémentée.
+
+![methodesWS](https://github.com/WildCodeSchool/wns-javaangular-2302-devadore/assets/90612769/4c7c8074-d737-4ee4-be46-0575f7202b22)
