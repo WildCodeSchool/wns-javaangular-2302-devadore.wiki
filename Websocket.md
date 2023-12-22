@@ -10,3 +10,14 @@ L’autre fichier est RoomWebSocketHandler, on y ajoute le path (/websocket/room
  - L’une pour le handshake, c’est à dire l’initialisation de la connexion Websocket (donc une requête HTTP 101) 
  - Une pour la fermeture de la connexion 
  - Et une autre qui recevera des messages au format JSON venant du front. Par exemple, le front pourrait envoyé un message de type `{ "message" : "create" }` et on pourrait écrire une logique se basant sur ce JSON (Si le message contient “create” alors….).
+
+Configuration : <br>
+Un fichier de config coté back (WebSocketConfig.java).
+
+![configwebsocket](https://github.com/WildCodeSchool/wns-javaangular-2302-devadore/assets/90612769/5fac23e4-1e80-4644-8573-1e5d7d719657)
+
+On y déclare de nouveaux beans.
+- La méthode atmosphereServlet retourne simplement une instance de AtmosphereServlet. C’est notre point d’entrer pour gérer les requêtes Websocket.
+- La méthode atmosphereServletRegistration permet d’enregistrer un nouveau servlet. Dans le contexte d’une application SpringBoot toutes les requêtes http passent par le DispatcherServlet et les redirige vers nos controller. Le but ici est de traiter les requêtes Websocket vers le servlet Atmosphere. On déclare donc un chemin ou toutes les requêtes commençant par “/websocket/” seront traité par astmosphereServlet et non par le DispatcherServlet 
+Puis on configure le servlet pour qu’Atmosphere sache où chercher les composants essentiels à son fonctionnement et dans quel package il doit scruter les classes. On fait en sorte que le servlet soit prêt à l’emploi directement au chargement de l’app et qu’il prenne en charge les requêtes asynchrones.
+- La méthode atmosphereFramework retourne le framework associé au servlet, permettant un accès plus facile pour d'autres configurations ou utilisations dans l'application.
